@@ -1,0 +1,19 @@
+.toolbar-spacer {
+  flex: 1 1 auto;
+}
+
+.nav-links-container {
+  display: flex;
+  gap: 1rem;
+}
+
+.main-viewport {
+  padding: 2rem;
+  min-height: calc(100vh - 64px); /* Subtracts toolbar height */
+  background-color: #f5f5f5;
+}
+
+/* Material Elevation for the header */
+.mat-toolbar.mat-primary {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}

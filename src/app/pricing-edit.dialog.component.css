@@ -1,0 +1,11 @@
+.edit-dialog-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 10px !important;
+    min-width: 350px;
+}
+
+.full-width {
+    width: 100%;
+}

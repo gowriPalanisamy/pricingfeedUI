@@ -1,0 +1,61 @@
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+
+body {
+  margin: 0;
+  font-family: Roboto, Arial;
+  background-color: #f5f7fa; /* A light grey background makes the white cards pop */
+}
+
+/* Flexbox Layout for the Header */
+.header-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.header-left, .header-right {
+  flex: 1; /* These sections will grow equally to push the center to the middle */
+  display: flex;
+}
+
+.header-right {
+  justify-content: flex-end; /* Pushes Logout to the far right corner */
+}
+
+.header-center {
+  flex: 2; /* Gives the middle section more space */
+  text-align: center;
+}
+
+.brand-title {
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 1.2rem;
+}
+
+/* Adds a nice subtle shadow to the navbar */
+.shadow {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.cdk-overlay-container {
+    position: fixed;
+    z-index: 9999 !important;
+    pointer-events: none;
+}
+
+.cdk-global-overlay-wrapper {
+    pointer-events: auto;
+    display: flex;
+    position: absolute;
+    z-index: 9999 !important;
+}
+
+/* This forces the actions column to be visible and wide */
+/* .mat-column-actions {
+    display: table-cell !important;
+    min-width: 100px;
+    border: 1px solid red; /* Temporary: if you see a red box, the column IS there 
+} 
+*/

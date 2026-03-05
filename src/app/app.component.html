@@ -1,0 +1,22 @@
+<mat-toolbar color="primary" class="shadow">
+  <div class="header-container">
+    
+    <div class="header-left">
+      <button mat-button routerLink="/pricing" *ngIf="isLoggedIn()">
+      </button>
+    </div>
+
+    <div class="header-center">
+      <span class="brand-title">Retail Pricing</span>
+    </div>
+
+    <div class="header-right">
+      <button mat-flat-button color="warn" routerLink="/logout" *ngIf="isLoggedIn()">
+        <span>Logout</span>
+      </button>
+    </div>
+    
+  </div>
+</mat-toolbar>
+
+<router-outlet></router-outlet>
